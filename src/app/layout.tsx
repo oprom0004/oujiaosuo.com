@@ -21,6 +21,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: import('react').ReactNode }) {
   return (
     <html lang="zh-CN">
+      <head>
+        <script defer src="https://umamimy.vercel.app/script.js" data-website-id="f908f277-d9c2-4cab-82e5-6d46cf0b88d3" />
+      </head>
       <body>{children}</body>
     </html>
   );
