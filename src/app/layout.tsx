@@ -8,8 +8,8 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   title: {
-    template: `%s | ${siteConfig.titleSuffix}`,
-    default: siteConfig.titleDefault,
+    template: `欧易|%s | ${siteConfig.titleSuffix}`,
+    default: `欧易|${siteConfig.titleDefault}`,
   },
   description: siteConfig.description,
   icons: {
