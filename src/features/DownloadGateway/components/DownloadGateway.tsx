@@ -53,6 +53,7 @@ export default function DownloadGateway({
 
     useEffect(() => {
         setMounted(true)
+        fetchGatewayConfig().then((data) => setConfig(data)).catch(() => {});
         return () => setMounted(false)
     }, [])
 
